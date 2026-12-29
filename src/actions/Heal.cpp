@@ -23,18 +23,18 @@ void Heal::use(Battler& battler)
     }
 }
 
-const int Heal::getMaxHeal() {
+int Heal::getMaxHeal() {
     return maxHeal;
 }
 
-const int Heal::getMinHeal() {
+int Heal::getMinHeal() {
     return minHeal;
 }
 
-const int Heal::getMpCost() {
+int Heal::getMpCost() {
     return mpCost;
 }
 
-const string &Heal::getName() {
+string Heal::getName() {
     return name;
 }

@@ -1,7 +1,3 @@
-//
-// Created by Skye on 30/05/2025.
-//
-
 #ifndef MEDITATE_H
 #define MEDITATE_H
 
@@ -10,14 +6,14 @@
 
 class Recover {
 public:
-    Recover(const string name, int minRecover, int maxRecover) : name{name}, minRecover{minRecover}, maxRecover{maxRecover} {};
+    Recover(string name, int minRecover, int maxRecover) : name{name}, minRecover{minRecover}, maxRecover{maxRecover} {};
     void use(Battler& user);
 
-    const string& getName();
-    const int getMinRecover();
-    const int getMaxRecover();
+    string getName();
+    int getMinRecover();
+    int getMaxRecover();
 private:
-    const string& name;
+    string name;
     int minRecover;
     int maxRecover;
 };

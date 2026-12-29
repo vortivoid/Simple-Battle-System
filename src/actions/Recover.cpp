@@ -1,7 +1,3 @@
-//
-// Created by Skye on 30/05/2025.
-//
-
 #include "Recover.h"
 
 #include <iostream>
@@ -19,14 +15,14 @@ void Recover::use(Battler& user)
     }
 }
 
-const string& Recover::getName() {
+string Recover::getName() {
     return name;
 }
 
-const int Recover::getMinRecover() {
+int Recover::getMinRecover() {
     return minRecover;
 }
 
-const int Recover::getMaxRecover() {
+int Recover::getMaxRecover() {
     return maxRecover;
 }

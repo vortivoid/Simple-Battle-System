@@ -1,7 +1,3 @@
-//
-// Created by Skye on 30/05/2025.
-//
-
 #ifndef HEAL_H
 #define HEAL_H
 
@@ -13,12 +9,12 @@ public:
     Heal(string name, int minHeal, int maxHeal, int mpCost) : name{name}, minHeal{minHeal}, maxHeal{maxHeal} {};
     void use(Battler& battler);
 
-    const string& getName();
-    const int getMinHeal();
-    const int getMaxHeal();
-    const int getMpCost();
+    string getName();
+    int getMinHeal();
+    int getMaxHeal();
+    int getMpCost();
 private:
-    const string& name;
+    string name;
     int minHeal;
     int maxHeal;
     int mpCost;

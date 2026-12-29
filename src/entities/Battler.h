@@ -1,7 +1,3 @@
-//
-// Created by Skye on 29/05/2025.
-//
-
 #ifndef BATTLER_H
 #define BATTLER_H
 

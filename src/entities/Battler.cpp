@@ -1,7 +1,3 @@
-//
-// Created by Skye on 29/05/2025.
-//
-
 #include "Battler.h"
 
 const string &Battler::getName() const {

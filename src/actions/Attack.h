@@ -1,7 +1,3 @@
-//
-// Created by Skye on 29/05/2025.
-//
-
 #ifndef ATTACK_H
 #define ATTACK_H
 

@@ -1,7 +1,3 @@
-//
-// Created by Skye on 30/05/2025.
-//
-
 #include "Heal.h"
 
 #include <iostream>

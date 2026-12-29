@@ -1,42 +1,42 @@
 #include "Battler.h"
 
-const string &Battler::getName() const {
+string Battler::getName() {
    return name;
 }
-int Battler::getHp() const {
+int Battler::getHp() {
    return hp;
 }
-int Battler::getMp() const {
+int Battler::getMp() {
    return mp;
 }
-int Battler::getMaxHp() const {
+int Battler::getMaxHp() {
    return maxHp;
 }
-int Battler::getMaxMp() const {
+int Battler::getMaxMp() {
    return maxMp;
 }
 
 
-bool Battler::isAlive() const {
+bool Battler::isAlive() {
    return (hp > 0);
 }
-bool Battler::isFullHp() const {
+bool Battler::isFullHp() {
    return (hp == maxHp);
 }
-bool Battler::isFullMp() const {
+bool Battler::isFullMp() {
    return (mp == maxMp);
 }
 
-void Battler::reduceHp(const int amount) {
+void Battler::reduceHp(int amount) {
    hp = max(0, hp -= amount);
 }
-void Battler::reduceMp(const int amount) {
+void Battler::reduceMp(int amount) {
    mp = max(0, mp - amount);
 }
-void Battler::recoverHp(const int amount) {
+void Battler::recoverHp(int amount) {
    hp = min(maxHp, hp + amount);
 }
-void Battler::recoverMp(const int amount) {
+void Battler::recoverMp(int amount) {
    mp = min(maxMp, mp + amount);
 }
 
